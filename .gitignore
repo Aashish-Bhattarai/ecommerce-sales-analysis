@@ -2,4 +2,15 @@
 __pycache__/
 *.pyc
 .env
-data/sales_data.csv
+
+# virtualenv
+.venv/
+venv/
+
+# dataset: fetched by src/download_data.py, not committed (45 MB zip + parquet)
+data/*.zip
+data/*.parquet
+data/*.csv
+
+# generated figures (also embedded in the executed notebook)
+reports/*.png
